@@ -151,7 +151,7 @@
 
   /* Форма: заявка уходит в WhatsApp */
   /* Конверсии Google Ads: звонок, WhatsApp, отправка формы. Переход не задерживаем, доставка через beacon */
-  var CONV = { tel: 'AW-18557541724/AAcrCMPYyrIdENy69pBF', wa: 'AW-18557541724/HCWzCNrgyrIdENy69pBF', form: 'AW-18557541724/rECwCMnl0rIdENy69pBF' };
+  var CONV = { tel: 'AW-18627164528/1W2rCN_fv8kdEPDyj7JF', wa: 'AW-18627164528/_3_pCOLfv8kdEPDyj7JF', form: 'AW-18627164528/fuisCOXfv8kdEPDyj7JF' };
   var conv = function (k) {
     if (typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: CONV[k], value: 1.0, currency: 'USD', transport_type: 'beacon' });
   };
